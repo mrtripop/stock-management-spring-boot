@@ -147,13 +147,12 @@ replay_pid*
 # custom
 target
 commitlint/node_modules
-_bmad
-_bmad-output
-.gemini
 .gitnexus
 .superpowers
 .agents
+
 demo-ui
 .worktrees
 .env.dev
 .env.local
+.claude/settings.local.json
