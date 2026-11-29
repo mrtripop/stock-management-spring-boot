@@ -23,6 +23,17 @@ I prepare for these steps for setting up by open `terminal` and run `make setup-
 
 ## Configuration
 
+**Environment file**
+
+Credentials are not committed. Copy the template and fill in the blank values before you run the application:
+
+```shell
+cp .env.example .env.local
+```
+
+Set `AUTH_JWT_SECRET` to a random value (for example `openssl rand -base64 64`). The IntelliJ run configuration
+reads `.env.local`.
+
 Go to `src/main/resourse` file `application.yml`<br/>
 
 **Datasource Connection**

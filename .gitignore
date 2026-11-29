@@ -150,5 +150,9 @@ commitlint/node_modules
 .gitnexus
 .superpowers
 .agents
+
+demo-ui
 .worktrees
+.env.dev
+.env.local
 .claude/settings.local.json
