@@ -1,9 +1,8 @@
-package com.mrtripop.product.component;
+package com.mrtripop.exception;
 
 import com.mrtripop.constant.BaseStatusCode;
-import com.mrtripop.exception.ApplicationException;
+import com.mrtripop.constant.ErrorCode;
 import com.mrtripop.model.ResponseBody;
-import com.mrtripop.product.constant.ErrorCode;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;

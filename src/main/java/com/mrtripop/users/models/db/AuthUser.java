@@ -1,6 +1,6 @@
 package com.mrtripop.users.models.db;
 
-import com.mrtripop.product.models.db.AuditEntity;
+import com.mrtripop.model.AuditEntity;
 import com.mrtripop.users.models.UserRole;
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;

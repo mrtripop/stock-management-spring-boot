@@ -2,7 +2,7 @@ package com.mrtripop.inventory.models.db;
 
 import com.mrtripop.clinical.models.db.Brand;
 import com.mrtripop.clinical.models.db.Store;
-import com.mrtripop.product.models.db.AuditEntity;
+import com.mrtripop.model.AuditEntity;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Getter;

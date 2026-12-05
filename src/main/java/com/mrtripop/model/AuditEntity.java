@@ -1,4 +1,4 @@
-package com.mrtripop.product.models.db;
+package com.mrtripop.model;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.EntityListeners;
@@ -22,12 +22,12 @@ import org.springframework.data.jpa.domain.support.AuditingEntityListener;
 @MappedSuperclass
 @EntityListeners(AuditingEntityListener.class)
 public abstract class AuditEntity {
-  /** CreatedAt: Time that product is created */
+  /** CreatedAt: Time that the record is created */
   @CreatedDate
   @Column(name = "created_at", columnDefinition = "BIGINT")
   private Long createdAt;
 
-  /** UpdatedAt: Time that product is updated */
+  /** UpdatedAt: Time that the record is updated */
   @LastModifiedDate
   @Column(name = "updated_at", columnDefinition = "BIGINT")
   private Long updatedAt;

@@ -1,6 +1,6 @@
 package com.mrtripop.clinical.models.db;
 
-import com.mrtripop.product.models.db.AuditEntity;
+import com.mrtripop.model.AuditEntity;
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.FetchType;
