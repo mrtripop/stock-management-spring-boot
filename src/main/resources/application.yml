@@ -51,8 +51,6 @@ config:
       expiry-warning-days: ${EXPIRY_WARNING_DAYS:30}
       scan-cron: ${ACTION_QUEUE_SCAN_CRON:0 0 6 * * *}
       enabled: ${ACTION_QUEUE_ENABLED:true}
-  spotify:
-    url: https://spotify23.p.rapidapi.com
 
 auth:
   jwt:
